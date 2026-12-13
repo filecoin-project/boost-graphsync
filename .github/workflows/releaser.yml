@@ -1,11 +1,11 @@
-# File managed by web3-bot. DO NOT EDIT.
-# See https://github.com/protocol/.github/ for details.
-
 name: Releaser
 on:
   push:
     paths: [ 'version.json' ]
 
+permissions:
+  contents: write
+
 jobs:
   releaser:
-    uses: protocol/.github/.github/workflows/releaser.yml@master
+    uses: filecoin-project/unified-github-workflows/.github/workflows/releaser.yml@8f9b19755fdaaeac449a3672fbb392b4e5edd318
